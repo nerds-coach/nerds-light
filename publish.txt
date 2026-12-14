@@ -1,0 +1,9 @@
+total 762016
+-rw-r--r-- 1 runner runner       421 Dec 14 15:27 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 329260124 Dec 14 15:27 lightcraft-0.23.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner 161020806 Dec 14 15:27 lightcraft-0.23.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 127143936 Dec 14 15:27 lightcraft-0.23.0-windows-x64.msi
+-rw-r--r-- 1 runner runner 162871970 Dec 14 15:27 lightcraft-cli-0.23.0-macos-universal.zip
+54728 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-light/releases/tag/untagged-3ba813bbcb002629f30c
+https://github.com/nerds-coach/nerds-light/releases/tag/v0.23.0
