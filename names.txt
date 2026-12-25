@@ -1,0 +1,308 @@
+NERDS names: 286 changes, 20 kept, 0 warnings
+
+rust  apps/lightcraft-cli/src/main.rs:30  '\\\nlightcraft-cli — headless LightCraft (photo library + raw developer)\n\nUSAGE:\n  lightcraf' -> '\\\nlightcraft-cli — headless NERDS Light (photo library + raw developer)\n\nUSAGE:\n  lightcra'
+rust  apps/lightcraft-cli/src/main.rs:154  '{e}\\nOpen a LightCraft library with `--library DIR` (an empty folder makes a new one) and ' -> '{e}\\nOpen a NERDS Light library with `--library DIR` (an empty folder makes a new one) and'
+rust  apps/lightcraft-cli/src/main.rs:170  'lightcraft-cli: `{arg}` belongs to the LightCraft desktop app, not the headless CLI' -> 'lightcraft-cli: `{arg}` belongs to the NERDS Light desktop app, not the headless CLI'
+rust  apps/lightcraft-cli/src/main.rs:428  '--when-closed decides what happens while LightCraft is closed; this session works without ' -> '--when-closed decides what happens while NERDS Light is closed; this session works without'
+rust  apps/lightcraft-cli/src/main.rs:439  'lightcraft-cli mcp: connected to LightCraft at {addr}' -> 'lightcraft-cli mcp: connected to NERDS Light at {addr}'
+rust  apps/lightcraft-cli/src/main.rs:443  'lightcraft-cli mcp: LightCraft is not reachable at {addr} yet ({e}); will retry on each ca' -> 'lightcraft-cli mcp: NERDS Light is not reachable at {addr} yet ({e}); will retry on each c'
+rust  apps/lightcraft-cli/src/main.rs:724  'LightCraft is not reachable at {addr} ({e}); start it with `lightcraft --control {}`' -> 'NERDS Light is not reachable at {addr} ({e}); start it with `lightcraft --control {}`'
+rust  apps/lightcraft/build.rs:59  'LightCraft Nightly' -> 'NERDS Light Nightly'
+rust  apps/lightcraft/build.rs:59  'LightCraft' -> 'NERDS Light'
+rust  apps/lightcraft/build.rs:62  'LightCraft Nightly photo library and raw developer' -> 'NERDS Light Nightly photo library and raw developer'
+rust  apps/lightcraft/build.rs:62  'LightCraft photo library and raw developer' -> 'NERDS Light photo library and raw developer'
+rust  apps/lightcraft/src/appkit_defaults.rs:121  'A macOS setting outside LightCraft (a launch argument or an installed profile) keeps the s' -> 'A macOS setting outside NERDS Light (a launch argument or an installed profile) keeps the '
+rust  apps/lightcraft/src/editors.rs:129  "PhotoCraft isn't installed. Get it from getartcraft.com/apps/photocraft, or give where it " -> "NERDS Photo isn't installed. Get it from getartcraft.com/apps/photocraft, or give where it"
+kept  apps/lightcraft/src/editors.rs:200  out.extend(env(var).map(|d| Path::new(&d).join("PhotoCraft").join("photocraft.exe")));
+kept  apps/lightcraft/src/editors.rs:202  out.extend(env("LOCALAPPDATA").map(|d| Path::new(&d).join("Programs").join("PhotoCraft").join("photocraft.exe")));
+rust  apps/lightcraft/src/gpu_crash.rs:54  'LightCraft closed unexpectedly while using the GPU last time ({what}), so GPU rendering is' -> 'NERDS Light closed unexpectedly while using the GPU last time ({what}), so GPU rendering i'
+rust  apps/lightcraft/src/gpu_crash.rs:255  "LightCraft restarted because the window's GPU device was lost. Your library was reopened. " -> "NERDS Light restarted because the window's GPU device was lost. Your library was reopened."
+rust  apps/lightcraft/src/launch.rs:3  '\\\nlightcraft — photo library + raw developer\n\nUSAGE: lightcraft [OPTIONS] [FILES/FOLDERS…]' -> '\\\nlightcraft — photo library + raw developer\n\nUSAGE: lightcraft [OPTIONS] [FILES/FOLDERS…]'
+rust  apps/lightcraft/src/launch.rs:80  '{dir} was not opened: LightCraft opens one library at a time. Open it with File → Open Lib' -> '{dir} was not opened: NERDS Light opens one library at a time. Open it with File → Open Li'
+rust  apps/lightcraft/src/launch.rs:168  'LightCraft renders on the CPU from its next start. You can turn GPU rendering back on in S' -> 'NERDS Light renders on the CPU from its next start. You can turn GPU rendering back on in '
+rust  apps/lightcraft/src/launch.rs:178  'LightCraft stopped: {text}' -> 'NERDS Light stopped: {text}'
+rust  apps/lightcraft/src/launch.rs:195  'LightCraft could not open its window: {error}' -> 'NERDS Light could not open its window: {error}'
+rust  apps/lightcraft/src/main.rs:121  'LightCraft {}' -> 'NERDS Light {}'
+rust  apps/lightcraft/src/main.rs:382  'LightCraft launch profile: {error}' -> 'NERDS Light launch profile: {error}'
+rust  apps/lightcraft/src/main.rs:388  'LightCraft launch profile: {error}' -> 'NERDS Light launch profile: {error}'
+rust  apps/lightcraft/src/main.rs:422  'LightCraft {}' -> 'NERDS Light {}'
+rust  apps/lightcraft/src/main.rs:432  'LightCraft {}' -> 'NERDS Light {}'
+rust  apps/lightcraft/src/main.rs:574  'LightCraft {}, log file {}' -> 'NERDS Light {}, log file {}'
+rust  apps/lightcraft/src/main.rs:791  "LightCraft Nightly could not record this session's exit, so an unexpected close will not b" -> "NERDS Light Nightly could not record this session's exit, so an unexpected close will not "
+rust  apps/lightcraft/src/main.rs:797  'LightCraft Nightly closed unexpectedly last time. The library kept its recovery records, s' -> 'NERDS Light Nightly closed unexpectedly last time. The library kept its recovery records, '
+rust  apps/lightcraft/src/main.rs:953  'LightCraft could not open its window with {}: {e}; trying the next renderer' -> 'NERDS Light could not open its window with {}: {e}; trying the next renderer'
+rust  apps/lightcraft/src/native_menu.rs:472  'LightCraft' -> 'NERDS Light'
+rust  apps/lightcraft/src/native_menu.rs:473  'About LightCraft' -> 'About NERDS Light'
+rust  apps/lightcraft/src/native_menu.rs:475  'Quit LightCraft' -> 'Quit NERDS Light'
+rust  apps/lightcraft/src/native_menu.rs:483  'Hide LightCraft' -> 'Hide NERDS Light'
+rust  apps/lightcraft/src/native_menu.rs:489  'Quit LightCraft' -> 'Quit NERDS Light'
+rust  apps/lightcraft/src/panel_menu.rs:95  'LightCraft' -> 'NERDS Light'
+rust  apps/lightcraft/src/panel_menu.rs:97  'Hide LightCraft' -> 'Hide NERDS Light'
+rust  apps/lightcraft/src/prefs.rs:297  '{e}. LightCraft keeps trying.' -> '{e}. NERDS Light keeps trying.'
+kept  apps/lightcraft/src/profile_root.rs:25  display_name: "LightCraft",
+kept  apps/lightcraft/src/profile_root.rs:26  stable_dir_names: &["LightCraft", "lightcraft"],
+kept  apps/lightcraft/src/profile_root.rs:54  roots.push(local.join("Programs").join("ArtCraft").join("LightCraft"));
+kept  apps/lightcraft/src/profile_root.rs:58  roots.push(base.join("ArtCraft").join("LightCraft"));
+rust  apps/lightcraft/src/session.rs:186  'LightCraft Preset' -> 'NERDS Light Preset'
+rust  apps/lightcraft/src/window_backend.rs:38  'LightCraft could not reach the X server, so it opened on Wayland. Dropping files from a fi' -> 'NERDS Light could not reach the X server, so it opened on Wayland. Dropping files from a f'
+kept  apps/lightcraft/src/window_gpu.rs:240  app = "LightCraft",
+rust  crates/catalog/src/journal.rs:860  '{SNAPSHOT}: not a LightCraft catalog (format {:?})' -> '{SNAPSHOT}: not a NERDS Light catalog (format {:?})'
+rust  crates/catalog/src/journal.rs:1155  'LightCraft could not verify whether the upgrade from format v{from} was written: {e}. {}' -> 'NERDS Light could not verify whether the upgrade from format v{from} was written: {e}. {}'
+rust  crates/catalog/src/lib.rs:77  'this library was written by a newer version of LightCraft ({0}); update LightCraft to open' -> 'this library was written by a newer version of NERDS Light ({0}); update NERDS Light to op'
+rust  crates/catalog/src/lock.rs:84  'another LightCraft' -> 'another NERDS Light'
+rust  crates/catalog/src/lock.rs:114  'another LightCraft program' -> 'another NERDS Light program'
+rust  crates/catalog/src/safe_file.rs:1025  "{} is a link or not a regular file; LightCraft won't read or write a library file through " -> "{} is a link or not a regular file; NERDS Light won't read or write a library file through"
+rust  crates/codecs/src/heif.rs:25  "HEIC/HEIF support isn't included in this build of LightCraft" -> "HEIC/HEIF support isn't included in this build of NERDS Light"
+rust  crates/codecs/src/video.rs:202  'LightCraft video' -> 'NERDS Light video'
+kept  crates/codecs/src/video.rs:294  let opts = MuxOptions { doc_type: "webm".into(), cluster_duration_ns: 0, writing_app: "LightCraft".into(), ..Default::default() };
+rust  crates/denoise-core/src/builtin.rs:42  'Part of LightCraft: no download, no weights.' -> 'Part of NERDS Light: no download, no weights.'
+rust  crates/denoise-core/src/builtin.rs:47  'Block-matching collaborative filtering with a noise level measured from each photo, writte' -> 'Block-matching collaborative filtering with a noise level measured from each photo, writte'
+rust  crates/denoise-core/src/known.rs:36  'RawNIND by Benoit Brummer. Its author licenses these weights under your choice of Creative' -> 'RawNIND by Benoit Brummer. Its author licenses these weights under your choice of Creative'
+rust  crates/engine/src/aidefringe.rs:92  '{MANIFEST}: this LightCraft runs defringe models of contract `{CONTRACT}`, not `{}`' -> '{MANIFEST}: this NERDS Light runs defringe models of contract `{CONTRACT}`, not `{}`'
+rust  crates/engine/src/aidefringe.rs:175  "This model came without a {MANIFEST}, so LightCraft doesn't know who made it or under whic" -> "This model came without a {MANIFEST}, so NERDS Light doesn't know who made it or under whi"
+rust  crates/engine/src/aidefringe.rs:273  "this build of LightCraft can't run AI models" -> "this build of NERDS Light can't run AI models"
+rust  crates/engine/src/aidefringe.rs:568  "this build of LightCraft can't run AI models" -> "this build of NERDS Light can't run AI models"
+rust  crates/engine/src/apple_photos.rs:40  'on run argv\n\tif (count of argv) < 3 then error "LightCraft: no files to import" number -50' -> 'on run argv\n\tif (count of argv) < 3 then error "NERDS Light: no files to import" number -5'
+rust  crates/engine/src/apple_photos.rs:184  "LightCraft isn't allowed to control Photos. Allow it in System Settings › Privacy & Securi" -> "NERDS Light isn't allowed to control Photos. Allow it in System Settings › Privacy & Secur"
+rust  crates/engine/src/cmd/convert.rs:1191  '{ids?, colorSpace?: adobeRgb (default) | proPhoto | displayP3 | srgb, format?: tiff (defau' -> '{ids?, colorSpace?: adobeRgb (default) | proPhoto | displayP3 | srgb, format?: tiff (defau'
+rust  crates/engine/src/cmd/denoise.rs:113  "the id `builtin` is LightCraft's own denoiser: give the model another id in its denoise-mo" -> "the id `builtin` is NERDS Light's own denoiser: give the model another id in its denoise-m"
+rust  crates/engine/src/cmd/denoise.rs:191  'LightCraft does not know this file. Choose an ONNX file with a denoise-model.json beside i' -> 'NERDS Light does not know this file. Choose an ONNX file with a denoise-model.json beside '
+rust  crates/engine/src/cmd/denoise.rs:193  "No denoise-model.json beside this .onnx file. The model.json there is another app's descri" -> "No denoise-model.json beside this .onnx file. The model.json there is another app's descri"
+rust  crates/engine/src/cmd/denoise.rs:196  'No denoise-model.json beside this .onnx file: LightCraft needs one that says how to use th' -> 'No denoise-model.json beside this .onnx file: NERDS Light needs one that says how to use t'
+rust  crates/engine/src/cmd/denoise.rs:493  'LightCraft has no download for that model: get the file from its page, then add it' -> 'NERDS Light has no download for that model: get the file from its page, then add it'
+rust  crates/engine/src/cmd/denoise.rs:494  'LightCraft has no download for that model: get the file from its page, then add it' -> 'NERDS Light has no download for that model: get the file from its page, then add it'
+rust  crates/engine/src/cmd/denoise.rs:819  '{path, acknowledged: true, activate?: true, background?: false, inspectedModel?: manifest}' -> '{path, acknowledged: true, activate?: true, background?: false, inspectedModel?: manifest}'
+rust  crates/engine/src/cmd/denoise.rs:820  '{id, acknowledged: true} → {started, from} — fetch a model LightCraft has a pinned address' -> '{id, acknowledged: true} → {started, from} — fetch a model NERDS Light has a pinned addres'
+rust  crates/engine/src/cmd/denoise.rs:826  '{auto?: bool, cacheGb?: 1..10000, threads?: 1..64 | null, runOn?: auto | gpu | cpu} → the ' -> '{auto?: bool, cacheGb?: 1..10000, threads?: 1..64 | null, runOn?: auto | gpu | cpu} → the '
+rust  crates/engine/src/cmd/export.rs:251  '{paths: [absolute file paths], album?: name (an album at the top level of Photos, made whe' -> '{paths: [absolute file paths], album?: name (an album at the top level of Photos, made whe'
+rust  crates/engine/src/cmd/face_models.rs:361  'LightCraft has no download for that model: get the file from its page, then add it' -> 'NERDS Light has no download for that model: get the file from its page, then add it'
+rust  crates/engine/src/cmd/face_models.rs:544  '{id, acknowledged: true} → {started, from} — fetch a recognition model LightCraft has a pi' -> '{id, acknowledged: true} → {started, from} — fetch a recognition model NERDS Light has a p'
+rust  crates/engine/src/cmd/lens_refresh.rs:545  'Lens profiles apply to raws LightCraft develops. This one is shown from its embedded previ' -> 'Lens profiles apply to raws NERDS Light develops. This one is shown from its embedded prev'
+rust  crates/engine/src/cmd/map.rs:723  '{ids?: [PhotoId]} → {changed, cleared} — clears the GPS position of the photos (default: t' -> '{ids?: [PhotoId]} → {changed, cleared} — clears the GPS position of the photos (default: t'
+rust  crates/engine/src/cmd/masks.rs:787  '{runOn?: auto | cpu} → {runOn} — where SAM 3 runs (Settings → Performance → AI masks): `au' -> '{runOn?: auto | cpu} → {runOn} — where SAM 3 runs (Settings → Performance → AI masks): `au'
+rust  crates/engine/src/cmd/masks.rs:803  "{acknowledged: true} — download the SAM 3 model (about 3.4 GB, Meta's SAM License, not Lig" -> "{acknowledged: true} — download the SAM 3 model (about 3.4 GB, Meta's SAM License, not NER"
+kept  crates/engine/src/config.rs:99  Platform::Windows => folder("APPDATA").map(|a| a.join("LightCraft")),
+kept  crates/engine/src/config.rs:143  Platform::Windows => set("LOCALAPPDATA").map(|a| PathBuf::from(a).join("LightCraft").join("Cache")),
+rust  crates/engine/src/demo.rs:30  'LightCraft Demo' -> 'NERDS Light Demo'
+rust  crates/engine/src/denoise/gpu.rs:28  'LightCraft closed while it was setting up the graphics card for AI Denoise last time' -> 'NERDS Light closed while it was setting up the graphics card for AI Denoise last time'
+kept  crates/engine/src/export/encoding.rs:390  software: Some("LightCraft".into()),
+kept  crates/engine/src/files/probe.rs:239  let generated_dng = detected == lightcraft_raw::RawFormat::Dng && m.software.as_deref().is_some_and(|s| s.trim().starts_with("LightCraft"));
+rust  crates/engine/src/import/reads.rs:221  'a drive is not answering: {} reads that were given up are still waiting for it (try again ' -> 'a drive is not answering: {} reads that were given up are still waiting for it (try again '
+rust  crates/engine/src/lensfun_download.rs:402  'the lens database is already downloading (in another LightCraft window)' -> 'the lens database is already downloading (in another NERDS Light window)'
+rust  crates/engine/src/lensfun_download.rs:424  'could not download the lens database ({detail}): check the internet connection; LightCraft' -> 'could not download the lens database ({detail}): check the internet connection; NERDS Ligh'
+rust  crates/engine/src/lensfun_download.rs:433  'lensfun lens database (data/db), commit {COMMIT}\nfrom https://github.com/lensfun/lensfun, ' -> 'lensfun lens database (data/db), commit {COMMIT}\nfrom https://github.com/lensfun/lensfun, '
+rust  crates/engine/src/lib.rs:138  'saved in memory but not written to disk: {0}; LightCraft will retry' -> 'saved in memory but not written to disk: {0}; NERDS Light will retry'
+rust  crates/engine/src/lib.rs:146  '{} is a Lightroom Classic catalog, not a LightCraft library; import it into a LightCraft l' -> '{} is a Lightroom Classic catalog, not a NERDS Light library; import it into a NERDS Light'
+rust  crates/engine/src/library.rs:45  'LightCraft Library' -> 'NERDS Light Library'
+rust  crates/engine/src/library.rs:687  'LightCraft' -> 'NERDS Light'
+rust  crates/engine/src/library.rs:737  'Earlier versions of LightCraft cannot open this upgraded library. The previous catalog is ' -> 'Earlier versions of NERDS Light cannot open this upgraded library. The previous catalog is'
+rust  crates/engine/src/library.rs:755  "{name}: {why}, and it couldn't be set aside ({e}). LightCraft won't overwrite the file." -> "{name}: {why}, and it couldn't be set aside ({e}). NERDS Light won't overwrite the file."
+rust  crates/engine/src/library.rs:766  "{name}: {why}, and it couldn't be set aside ({w}). LightCraft won't overwrite the file." -> "{name}: {why}, and it couldn't be set aside ({w}). NERDS Light won't overwrite the file."
+rust  crates/engine/src/library.rs:778  "{name} couldn't be read ({e}). LightCraft uses the defaults for now and won't overwrite th" -> "{name} couldn't be read ({e}). NERDS Light uses the defaults for now and won't overwrite t"
+rust  crates/engine/src/library.rs:795  "{name} is damaged ({err}) and couldn't be set aside ({w}). LightCraft uses the defaults an" -> "{name} is damaged ({err}) and couldn't be set aside ({w}). NERDS Light uses the defaults a"
+rust  crates/engine/src/library.rs:998  '{} is not a LightCraft library' -> '{} is not a NERDS Light library'
+rust  crates/engine/src/library.rs:1001  '{} is not a LightCraft library' -> '{} is not a NERDS Light library'
+rust  crates/engine/src/library.rs:1045  '{} is not a LightCraft library' -> '{} is not a NERDS Light library'
+rust  crates/engine/src/library.rs:1048  '{} is not a LightCraft library' -> '{} is not a NERDS Light library'
+rust  crates/engine/src/library.rs:2203  'This library is open without protection against a second program: its catalog.lock is a li' -> 'This library is open without protection against a second program: its catalog.lock is a li'
+rust  crates/engine/src/library.rs:2209  "This library could not be locked (its catalog.lock file can't be locked where it is stored" -> "This library could not be locked (its catalog.lock file can't be locked where it is stored"
+rust  crates/engine/src/lightroom_backup.rs:164  'the catalog in this backup unpacks to {} GB, more than LightCraft reads' -> 'the catalog in this backup unpacks to {} GB, more than NERDS Light reads'
+rust  crates/engine/src/lightroom_catalog.rs:943  "image {}: not imported; {} isn't one of the file types LightCraft reads" -> "image {}: not imported; {} isn't one of the file types NERDS Light reads"
+rust  crates/engine/src/media/render.rs:535  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/engine/src/merge.rs:435  'LightCraft Photo Merge' -> 'NERDS Light Photo Merge'
+rust  crates/engine/src/open_path.rs:32  "{name} isn't one of the file types LightCraft reads, so it isn't handed to another applica" -> "{name} isn't one of the file types NERDS Light reads, so it isn't handed to another applic"
+rust  crates/engine/src/open_path.rs:43  "{name} points at {}, which isn't a file type LightCraft reads" -> "{name} points at {}, which isn't a file type NERDS Light reads"
+rust  crates/engine/src/originals.rs:184  '{}: LightCraft cannot tell whether this is {what} in the library ({e}) and never writes ov' -> '{}: NERDS Light cannot tell whether this is {what} in the library ({e}) and never writes o'
+rust  crates/engine/src/originals.rs:193  '{} is {what} in the library: LightCraft never writes over an original (choose another fold' -> '{} is {what} in the library: NERDS Light never writes over an original (choose another fol'
+rust  crates/engine/src/print/template.rs:159  'print template file version {n} is not one this version of LightCraft reads (1 to {FILE_VE' -> 'print template file version {n} is not one this version of NERDS Light reads (1 to {FILE_V'
+kept  crates/engine/src/print_pdf.rs:19  producer: "LightCraft".into(),
+rust  crates/engine/src/segment.rs:430  '{NOT_INSTALLED}. Download it (about {:.1} GB, {LICENSE_NAME}) when LightCraft offers it, w' -> '{NOT_INSTALLED}. Download it (about {:.1} GB, {LICENSE_NAME}) when NERDS Light offers it, '
+rust  crates/engine/src/segment/worker.rs:105  "The GPU couldn't run the AI mask model, so it runs on the CPU until LightCraft restarts (s" -> "The GPU couldn't run the AI mask model, so it runs on the CPU until NERDS Light restarts ("
+rust  crates/engine/src/segment/worker.rs:459  "the GPU couldn't run it ({why}); the CPU until LightCraft restarts" -> "the GPU couldn't run it ({why}); the CPU until NERDS Light restarts"
+kept  crates/engine/src/sidecar.rs:1019  software: Some("LightCraft".into()),
+kept  crates/engine/src/slide_overlay.rs:219  text: "LightCraft".into(),
+rust  crates/engine/src/slide_template.rs:212  'made by a newer LightCraft (template version {n}; this one reads version {VERSION}): updat' -> 'made by a newer NERDS Light (template version {n}; this one reads version {VERSION}): upda'
+rust  crates/engine/src/slide_template.rs:383  "the file name isn't one LightCraft makes (letters, digits, spaces, - _ ( ) only); rename t" -> "the file name isn't one NERDS Light makes (letters, digits, spaces, - _ ( ) only); rename "
+rust  crates/engine/src/slide_template.rs:475  "`{id}` isn't a template id (user templates are `user:` and a file name LightCraft made)" -> "`{id}` isn't a template id (user templates are `user:` and a file name NERDS Light made)"
+rust  crates/engine/src/slide_template.rs:516  'user templates need a settings folder, and this LightCraft has none (the web build, or LIG' -> 'user templates need a settings folder, and this NERDS Light has none (the web build, or LI'
+rust  crates/faces/src/catalog.rs:95  'that id belongs to a model LightCraft already knows' -> 'that id belongs to a model NERDS Light already knows'
+rust  crates/faces/src/catalog.rs:98  'LightCraft already knows a model with that file' -> 'NERDS Light already knows a model with that file'
+rust  crates/faces/src/suggest.rs:97  'LightCraft does not know where this model came from or what its licence allows. Use it onl' -> 'NERDS Light does not know where this model came from or what its licence allows. Use it on'
+rust  crates/gpu/src/backend.rs:367  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/lib.rs:123  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/lib.rs:871  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/nn.rs:76  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3.rs:158  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3.rs:983  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3.rs:1102  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3.rs:1141  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3.rs:1160  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/gpu/src/sam3/neck.rs:389  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/mcp/src/backend.rs:107  'lost the LightCraft app at {addr} after sending `{method}` ({e}); the outcome is unknown a' -> 'lost the NERDS Light app at {addr} after sending `{method}` ({e}); the outcome is unknown '
+rust  crates/mcp/src/backend.rs:205  'LightCraft app at {} is not reachable: {e} (start it with `lightcraft --control PORT`)' -> 'NERDS Light app at {} is not reachable: {e} (start it with `lightcraft --control PORT`)'
+rust  crates/mcp/src/live.rs:34  'LightCraft' -> 'NERDS Light'
+rust  crates/mcp/src/live.rs:62  'LightCraft does not restrict agents to these folders yet: open files from read_folder and ' -> 'NERDS Light does not restrict agents to these folders yet: open files from read_folder and'
+rust  crates/mcp/src/live.rs:119  'no connection to LightCraft' -> 'no connection to NERDS Light'
+rust  crates/mcp/src/live.rs:264  'the open LightCraft window while it accepts agents, otherwise headless' -> 'the open NERDS Light window while it accepts agents, otherwise headless'
+rust  crates/mcp/src/server.rs:26  'LightCraft is a non-destructive photo library and raw developer (a Lightroom alternative).' -> 'NERDS Light is a non-destructive photo library and raw developer (a Lightroom alternative)'
+kept  crates/mcp/src/server.rs:220  "serverInfo": {"name": "lightcraft", "title": "LightCraft", "version": env!("CARGO_PKG_VERSION")},
+rust  crates/mcp/src/server.rs:305  'lightcraft-cli mcp: command tools could not be listed ({reason}); will announce them when ' -> 'lightcraft-cli mcp: command tools could not be listed ({reason}); will announce them when '
+rust  crates/mcp/src/tools.rs:117  'Run any LightCraft command by id with JSON params (see command_list for ids and parameter ' -> 'Run any NERDS Light command by id with JSON params (see command_list for ids and parameter'
+rust  crates/mcp/src/tools.rs:282  "macOS: after writing the files, add them to Apple Photos (Apple Events to Photos' import; " -> "macOS: after writing the files, add them to Apple Photos (Apple Events to Photos' import; "
+rust  crates/mcp/src/tools.rs:304  'Capture the LightCraft window (after pending renders finish) and return it as an image. To' -> 'Capture the NERDS Light window (after pending renders finish) and return it as an image. T'
+rust  crates/mcp/src/window.rs:34  'LightCraft at {addr} is not reachable: {e}' -> 'NERDS Light at {addr} is not reachable: {e}'
+rust  crates/mcp/src/window.rs:39  'LightCraft at {addr} refused the agent sign-in: {why}' -> 'NERDS Light at {addr} refused the agent sign-in: {why}'
+rust  crates/mcp/src/window.rs:45  "the program on {addr} did not prove it holds LightCraft's agent token; it is not LightCraf" -> "the program on {addr} did not prove it holds NERDS Light's agent token; it is not NERDS Li"
+rust  crates/mcp/src/window.rs:68  'the connection to LightCraft was lost' -> 'the connection to NERDS Light was lost'
+rust  crates/mcp/src/window.rs:79  "couldn't send `{method}` to LightCraft: {e}" -> "couldn't send `{method}` to NERDS Light: {e}"
+rust  crates/mcp/src/window.rs:87  'LightCraft closed the connection before answering `{method}`; it may have run' -> 'NERDS Light closed the connection before answering `{method}`; it may have run'
+rust  crates/mcp/src/window.rs:91  "LightCraft's answer to `{method}` is longer than {MAX_REPLY} bytes" -> "NERDS Light's answer to `{method}` is longer than {MAX_REPLY} bytes"
+rust  crates/mcp/src/window.rs:95  'no answer from LightCraft to `{method}`: {e}; it may have run' -> 'no answer from NERDS Light to `{method}`: {e}; it may have run'
+rust  crates/mcp/src/window.rs:100  "LightCraft's answer to `{method}` is not JSON" -> "NERDS Light's answer to `{method}` is not JSON"
+rust  crates/mcp/src/window.rs:109  'LightCraft refused the request' -> 'NERDS Light refused the request'
+kept  crates/merge/src/synth.rs:44  make: Some("LightCraft".into()),
+kept  crates/meta/src/xmp.rs:84  write_xmp_with(&to_craft(meta), &XmpWrite { toolkit: "LightCraft", namespace: Some(XmpNamespace { prefix: "lc", uri: LC_NS }), properties: &
+rust  crates/pipeline/src/color_table/decode.rs:114  "its header ({a}, {b}, {c}) is of a kind LightCraft doesn't know" -> "its header ({a}, {b}, {c}) is of a kind NERDS Light doesn't know"
+rust  crates/pipeline/src/color_table/decode.rs:131  "its colour space ({}) is one LightCraft doesn't know" -> "its colour space ({}) is one NERDS Light doesn't know"
+rust  crates/pipeline/src/color_table/decode.rs:132  "its tone curve ({}) is one LightCraft doesn't know" -> "its tone curve ({}) is one NERDS Light doesn't know"
+rust  crates/pipeline/src/color_table/decode.rs:133  "its gamut handling ({}) is one LightCraft doesn't know" -> "its gamut handling ({}) is one NERDS Light doesn't know"
+rust  crates/preview/src/disk.rs:70  "Signature: 8a477f597d28d172789f06886806bc55\\n\\\n# This folder holds LightCraft's thumbnail " -> "Signature: 8a477f597d28d172789f06886806bc55\\n\\\n# This folder holds NERDS Light's thumbnail"
+rust  crates/raw/src/dngwrite.rs:89  'LightCraft DNG 2' -> 'NERDS Light DNG 2'
+kept  crates/raw/src/dngwrite.rs:157  unknown_camera_model: Some("LightCraft"),
+rust  crates/segment/src/lib.rs:656  "{WEIGHTS_FILE} is Meta's original checkpoint (sam3.pt, or a sam3.safetensors conversion of" -> "{WEIGHTS_FILE} is Meta's original checkpoint (sam3.pt, or a sam3.safetensors conversion of"
+rust  crates/segment/src/lib.rs:807  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/segment/src/lib.rs:819  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/segment/src/lib.rs:828  'LightCraft is closing' -> 'NERDS Light is closing'
+rust  crates/ui-egui/src/agents.rs:88  "couldn't save the agent settings: LightCraft has no settings folder" -> "couldn't save the agent settings: NERDS Light has no settings folder"
+rust  crates/ui-egui/src/app.rs:53  'Cannot install the LightCraft UI runtime: {error}' -> 'Cannot install the NERDS Light UI runtime: {error}'
+rust  crates/ui-egui/src/app.rs:64  'LightCraft requires the UI runtime before the first pass: {installed:?}' -> 'NERDS Light requires the UI runtime before the first pass: {installed:?}'
+rust  crates/ui-egui/src/app.rs:976  '{n} change{} saved in memory but not written to disk: {e} — LightCraft will retry' -> '{n} change{} saved in memory but not written to disk: {e} — NERDS Light will retry'
+rust  crates/ui-egui/src/app/frame.rs:274  "The XMP sidecars of {n} photos couldn't be written (is their folder offline?). LightCraft " -> "The XMP sidecars of {n} photos couldn't be written (is their folder offline?). NERDS Light"
+rust  crates/ui-egui/src/bug_report.rs:298  'LightCraft bug report, {when}\\n\\n== What happened ==\\n{}\\n\\n== System ==\\n{}' -> 'NERDS Light bug report, {when}\\n\\n== What happened ==\\n{}\\n\\n== System ==\\n{}'
+rust  crates/ui-egui/src/bug_report.rs:483  'LightCraft uploads nothing itself. Create Report saves a report file to attach, and opens ' -> 'NERDS Light uploads nothing itself. Create Report saves a report file to attach, and opens'
+rust  crates/ui-egui/src/channel.rs:13  'LightCraft' -> 'NERDS Light'
+rust  crates/ui-egui/src/channel.rs:14  'LightCraft Nightly' -> 'NERDS Light Nightly'
+rust  crates/ui-egui/src/control.rs:869  'LightCraft Exports' -> 'NERDS Light Exports'
+rust  crates/ui-egui/src/dialogs.rs:76  'Welcome to LightCraft' -> 'Welcome to NERDS Light'
+rust  crates/ui-egui/src/dialogs.rs:102  'Everything in LightCraft is a command, so AI agents can drive the running app over MCP: cu' -> 'Everything in NERDS Light is a command, so AI agents can drive the running app over MCP: c'
+rust  crates/ui-egui/src/dialogs.rs:940  'About LightCraft' -> 'About NERDS Light'
+rust  crates/ui-egui/src/dialogs.rs:2473  'This is a Lightroom catalog, not a LightCraft library. Import it into a LightCraft library' -> 'This is a Lightroom catalog, not a NERDS Light library. Import it into a NERDS Light libra'
+rust  crates/ui-egui/src/dialogs.rs:2525  'LightCraft website' -> 'NERDS Light website'
+rust  crates/ui-egui/src/dialogs/export/core.rs:786  'The first time, macOS asks whether LightCraft may control Photos.' -> 'The first time, macOS asks whether NERDS Light may control Photos.'
+rust  crates/ui-egui/src/dialogs/faces.rs:519  'It is not a face recognition model LightCraft understands' -> 'It is not a face recognition model NERDS Light understands'
+rust  crates/ui-egui/src/dialogs/faces.rs:540  'Downloads from {host}. LightCraft then verifies and installs the model.' -> 'Downloads from {host}. NERDS Light then verifies and installs the model.'
+rust  crates/ui-egui/src/dialogs/faces.rs:543  'Downloads from {host}. LightCraft then verifies and installs the model, starts using it an' -> 'Downloads from {host}. NERDS Light then verifies and installs the model, starts using it a'
+rust  crates/ui-egui/src/dialogs/faces.rs:563  'LightCraft does not know this model, so it assumed:' -> 'NERDS Light does not know this model, so it assumed:'
+rust  crates/ui-egui/src/dialogs/faces.rs:576  'Nothing is fetched until you accept. The model is kept on this computer only; LightCraft n' -> 'Nothing is fetched until you accept. The model is kept on this computer only; NERDS Light '
+rust  crates/ui-egui/src/dialogs/faces.rs:578  'The model is kept on this computer only. LightCraft never uploads or shares it.' -> 'The model is kept on this computer only. NERDS Light never uploads or shares it.'
+rust  crates/ui-egui/src/dialogs/lightroom_destination.rs:498  'LightCraft opens the new library, then imports the catalog into it. Its folder must be new' -> 'NERDS Light opens the new library, then imports the catalog into it. Its folder must be ne'
+rust  crates/ui-egui/src/dialogs/merge.rs:416  'LightCraft could not align these photos with the included set, so the panorama leaves them' -> 'NERDS Light could not align these photos with the included set, so the panorama leaves the'
+rust  crates/ui-egui/src/dialogs/merge.rs:453  'LightCraft could not align these photos with the included set. Review the preview before m' -> 'NERDS Light could not align these photos with the included set. Review the preview before '
+rust  crates/ui-egui/src/dialogs/sam_model.rs:101  "Object and Describe masks use SAM 3, Meta's segmentation model. It isn't part of LightCraf" -> "Object and Describe masks use SAM 3, Meta's segmentation model. It isn't part of NERDS Lig"
+rust  crates/ui-egui/src/dialogs/sam_model.rs:109  "Meta's terms, not LightCraft's. Downloading it means accepting them." -> "Meta's terms, not NERDS Light's. Downloading it means accepting them."
+rust  crates/ui-egui/src/dialogs/settings/agents.rs:24  'AI apps reach the open LightCraft window once ArtCraft Launcher › Settings › AI agents is ' -> 'AI apps reach the open NERDS Light window once ArtCraft Launcher › Settings › AI agents is'
+rust  crates/ui-egui/src/dialogs/settings/agents.rs:86  'LightCraft test' -> 'NERDS Light test'
+rust  crates/ui-egui/src/dialogs/settings/general.rs:57  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/settings/general.rs:65  'Photo → Edit In → Edit in PhotoCraft (⇧⌘E, or right-click a photo) renders a copy with you' -> 'Photo → Edit In → Edit in NERDS Photo (⇧⌘E, or right-click a photo) renders a copy with yo'
+rust  crates/ui-egui/src/dialogs/settings/general.rs:267  'Offer the lens database download when LightCraft starts' -> 'Offer the lens database download when NERDS Light starts'
+rust  crates/ui-egui/src/dialogs/settings/import.rs:53  'LightCraft Default' -> 'NERDS Light Default'
+rust  crates/ui-egui/src/dialogs/settings/import.rs:183  'LightCraft Default' -> 'NERDS Light Default'
+rust  crates/ui-egui/src/dialogs/settings/import.rs:417  'In-memory session: these settings last until LightCraft quits.' -> 'In-memory session: these settings last until NERDS Light quits.'
+rust  crates/ui-egui/src/dialogs/settings/map.rs:179  'A tile server sees which tiles you look at (so roughly which places), your IP address and ' -> 'A tile server sees which tiles you look at (so roughly which places), your IP address and '
+rust  crates/ui-egui/src/dialogs/settings/map.rs:297  "Give the key only the static basemap tiles privilege. It is kept in LightCraft's settings " -> "Give the key only the static basemap tiles privilege. It is kept in NERDS Light's settings"
+rust  crates/ui-egui/src/dialogs/settings/performance.rs:154  'Photos ahead sets a maximum. The loupe prepares fewer photos when memory is tight. Choose ' -> 'Photos ahead sets a maximum. The loupe prepares fewer photos when memory is tight. Choose '
+rust  crates/ui-egui/src/dialogs/updates_ui.rs:138  'LightCraft Nightly is updated by the ArtCraft Launcher' -> 'NERDS Light Nightly is updated by the ArtCraft Launcher'
+rust  crates/ui-egui/src/dialogs/updates_ui.rs:199  'LightCraft Updates' -> 'NERDS Light Updates'
+rust  crates/ui-egui/src/dialogs/updates_ui.rs:399  'LightCraft Updates' -> 'NERDS Light Updates'
+rust  crates/ui-egui/src/i18n.rs:262  'LightCraft' -> 'NERDS Light'
+rust  crates/ui-egui/src/i18n.rs:458  'LightCraft could not open its window: {e}\\n\\nThe log file has the details: {path}' -> 'NERDS Light could not open its window: {e}\\n\\nThe log file has the details: {path}'
+rust  crates/ui-egui/src/i18n.rs:459  'LightCraft could not open its window: {e}' -> 'NERDS Light could not open its window: {e}'
+rust  crates/ui-egui/src/i18n.rs:461  'LightCraft could not start' -> 'NERDS Light could not start'
+rust  crates/ui-egui/src/i18n.rs:469  'LightCraft stopped unexpectedly: {e}\\n\\nThe log file has the details: {path}' -> 'NERDS Light stopped unexpectedly: {e}\\n\\nThe log file has the details: {path}'
+rust  crates/ui-egui/src/i18n.rs:470  'LightCraft stopped unexpectedly: {e}' -> 'NERDS Light stopped unexpectedly: {e}'
+rust  crates/ui-egui/src/i18n.rs:472  'LightCraft stopped' -> 'NERDS Light stopped'
+rust  crates/ui-egui/src/lens_db.rs:103  "this computer has no folder for LightCraft's data" -> "this computer has no folder for NERDS Light's data"
+rust  crates/ui-egui/src/lens_db.rs:115  'LightCraft can correct distortion and vignetting for many lenses using the open lens datab' -> 'NERDS Light can correct distortion and vignetting for many lenses using the open lens data'
+rust  crates/ui-egui/src/lens_db.rs:410  'Lens profiles apply to raws LightCraft develops. This one is shown from its embedded previ' -> 'Lens profiles apply to raws NERDS Light develops. This one is shown from its embedded prev'
+rust  crates/ui-egui/src/lens_db.rs:415  'The lens database could not be downloaded. LightCraft tries again the next time it starts.' -> 'The lens database could not be downloaded. NERDS Light tries again the next time it starts'
+rust  crates/ui-egui/src/lightroom_import.rs:165  'Lightroom catalog import is unavailable in browser builds; open the catalog in the native ' -> 'Lightroom catalog import is unavailable in browser builds; open the catalog in the native '
+rust  crates/ui-egui/src/links.rs:19  'LightCraft Help' -> 'NERDS Light Help'
+rust  crates/ui-egui/src/links.rs:21  'LightCraft Website' -> 'NERDS Light Website'
+rust  crates/ui-egui/src/links.rs:22  'LightCraft on GitHub' -> 'NERDS Light on GitHub'
+rust  crates/ui-egui/src/menus/files.rs:268  'Edit In opens only the editor set in Settings → External Editing, or PhotoCraft: choose an' -> 'Edit In opens only the editor set in Settings → External Editing, or NERDS Photo: choose a'
+rust  crates/ui-egui/src/menus/run.rs:2510  'LightCraft Presets' -> 'NERDS Light Presets'
+rust  crates/ui-egui/src/menus/run.rs:2513  'LightCraft Preset' -> 'NERDS Light Preset'
+rust  crates/ui-egui/src/menus/run.rs:3618  'LightCraft Effect Presets' -> 'NERDS Light Effect Presets'
+rust  crates/ui-egui/src/menus/ui_commands.rs:292  'Edit in PhotoCraft' -> 'Edit in NERDS Photo'
+rust  crates/ui-egui/src/menus/ui_commands.rs:317  'Quit LightCraft' -> 'Quit NERDS Light'
+rust  crates/ui-egui/src/menus/ui_commands.rs:338  'About LightCraft' -> 'About NERDS Light'
+rust  crates/ui-egui/src/menus/ui_commands.rs:347  'LightCraft Help' -> 'NERDS Light Help'
+rust  crates/ui-egui/src/menus/ui_commands.rs:350  'LightCraft Website' -> 'NERDS Light Website'
+rust  crates/ui-egui/src/menus/ui_commands.rs:351  'LightCraft on GitHub' -> 'NERDS Light on GitHub'
+rust  crates/ui-egui/src/panels/aidefringe.rs:83  "This build of LightCraft can't run AI models." -> "This build of NERDS Light can't run AI models."
+rust  crates/ui-egui/src/panels/aidefringe.rs:176  "No defringe model is installed. LightCraft doesn't come with one: install any ONNX defring" -> "No defringe model is installed. NERDS Light doesn't come with one: install any ONNX defrin"
+rust  crates/ui-egui/src/panels/denoise.rs:1047  'It is not a denoise model LightCraft understands' -> 'It is not a denoise model NERDS Light understands'
+rust  crates/ui-egui/src/panels/denoise.rs:1087  'Downloads from {host}. LightCraft then verifies and installs the model, keeping your curre' -> 'Downloads from {host}. NERDS Light then verifies and installs the model, keeping your curr'
+rust  crates/ui-egui/src/panels/denoise.rs:1089  'Downloads from {host}. LightCraft then verifies and installs the model, and makes AI Denoi' -> 'Downloads from {host}. NERDS Light then verifies and installs the model, and makes AI Deno'
+rust  crates/ui-egui/src/panels/denoise.rs:1107  'LightCraft does not know this model, so it assumed:' -> 'NERDS Light does not know this model, so it assumed:'
+rust  crates/ui-egui/src/panels/denoise.rs:1127  'Nothing is fetched until you accept. The model is kept on this computer only; LightCraft n' -> 'Nothing is fetched until you accept. The model is kept on this computer only; NERDS Light '
+rust  crates/ui-egui/src/panels/denoise.rs:1129  'The model is kept on this computer only. LightCraft never uploads or shares it.' -> 'The model is kept on this computer only. NERDS Light never uploads or shares it.'
+rust  crates/ui-egui/src/panels/detail/info.rs:236  "The camera's own JPEG, shown until LightCraft has rendered the raw. Judge colour and tone " -> "The camera's own JPEG, shown until NERDS Light has rendered the raw. Judge colour and tone"
+rust  crates/ui-egui/src/panels/grid.rs:1709  'Edit in PhotoCraft' -> 'Edit in NERDS Photo'
+rust  crates/ui-egui/src/panels/library_problem.rs:517  'There is no LightCraft library in this folder any more' -> 'There is no NERDS Light library in this folder any more'
+rust  crates/ui-egui/src/panels/library_problem.rs:778  'There is no LightCraft library in this folder any more.' -> 'There is no NERDS Light library in this folder any more.'
+rust  crates/ui-egui/src/panels/library_problem.rs:1189  "LightCraft couldn't find where to keep your library." -> "NERDS Light couldn't find where to keep your library."
+rust  crates/ui-egui/src/panels/library_problem.rs:1191  "LightCraft couldn't open the library at" -> "NERDS Light couldn't open the library at"
+rust  crates/ui-egui/src/panels/library_problem.rs:1201  "LightCraft couldn't find where to keep your library." -> "NERDS Light couldn't find where to keep your library."
+rust  crates/ui-egui/src/panels/library_problem.rs:1203  "LightCraft couldn't open the library at" -> "NERDS Light couldn't open the library at"
+rust  crates/ui-egui/src/panels/notices.rs:33  'LightCraft closed unexpectedly' -> 'NERDS Light closed unexpectedly'
+rust  crates/ui-egui/src/panels/notices.rs:128  'No graphics processor found: LightCraft renders on the CPU, which is much slower. Details ' -> 'No graphics processor found: NERDS Light renders on the CPU, which is much slower. Details'
+rust  crates/ui-egui/src/panels/second.rs:119  'LightCraft — Second Window' -> 'NERDS Light — Second Window'
+rust  crates/ui-egui/src/panels/topbar.rs:377  '{n} change{} saved in memory but not written to disk: {e}\\nLightCraft retries automaticall' -> '{n} change{} saved in memory but not written to disk: {e}\\nNERDS Light retries automatical'
+kept  crates/ui-egui/src/state/settings.rs:349  pub const PHOTOCRAFT: &str = "PhotoCraft";
+rust  crates/ui-egui/src/theme.rs:736  'LightCraft {}' -> 'NERDS Light {}'
+rust  crates/ui-egui/src/widgets.rs:390  'Nikon High Efficiency NEF (HE / HE★) uses intoPIX TicoRAW compression. LightCraft does not' -> 'Nikon High Efficiency NEF (HE / HE★) uses intoPIX TicoRAW compression. NERDS Light does no'
+rust  crates/ui-egui/src/widgets.rs:395  "LightCraft can't decode this raw variant yet ({}). You're editing the camera's embedded JP" -> "NERDS Light can't decode this raw variant yet ({}). You're editing the camera's embedded J"
+i18n  crates/ui-egui/locales/cs-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/cs.json  (35 lines)
+i18n  crates/ui-egui/locales/de-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/de.json  (98 lines)
+i18n  crates/ui-egui/locales/es-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/es.json  (45 lines)
+i18n  crates/ui-egui/locales/fi-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/fi.json  (33 lines)
+i18n  crates/ui-egui/locales/fr-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/fr.json  (105 lines)
+i18n  crates/ui-egui/locales/id-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/id.json  (33 lines)
+i18n  crates/ui-egui/locales/it-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/it.json  (40 lines)
+i18n  crates/ui-egui/locales/ja-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/ja.json  (46 lines)
+i18n  crates/ui-egui/locales/ka-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/ka.json  (104 lines)
+i18n  crates/ui-egui/locales/pl-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/pl.json  (45 lines)
+i18n  crates/ui-egui/locales/pt-br-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/pt-br.json  (31 lines)
+i18n  crates/ui-egui/locales/ru-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/ru.json  (48 lines)
+i18n  crates/ui-egui/locales/sv-formats.json  (10 lines)
+i18n  crates/ui-egui/locales/sv.json  (109 lines)
+i18n  crates/ui-egui/locales/uk-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/uk.json  (45 lines)
+i18n  crates/ui-egui/locales/vi-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/vi.json  (53 lines)
+i18n  crates/ui-egui/locales/zh-hans-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/zh-hans.json  (45 lines)
+i18n  crates/ui-egui/locales/zh-hant-formats.json  (9 lines)
+i18n  crates/ui-egui/locales/zh-hant.json  (45 lines)
+win   packaging/windows/font-licences.ps1  (1 lines)
+win   packaging/windows/lightcraft.wxs  (11 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (4 lines)
+win   packaging/windows/test-install-folder.ps1  (1 lines)
+mac   packaging/macos/Info.plist.in  (3 lines)
+mac   packaging/macos/dmg/generate.py  (2 lines)
+mac   packaging/macos/package.sh  (12 lines)
